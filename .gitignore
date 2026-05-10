@@ -1,0 +1,18 @@
+# Python / Backend
+backend/__pycache__/
+backend/venv/
+backend/.env
+backend/*.db
+backend/*.sqlite3
+backend/news_intelligence.db
+backend/news_intelligence_gemini.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.DS_Store
+
+# General
+.DS_Store
+*.log
